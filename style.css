@@ -1,0 +1,296 @@
+* {
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+body,html{
+    height: 100%;
+}
+/* NavBar */
+
+#home{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 4rem;
+    z-index: 10;
+}
+.logo{
+    font-size: 2rem;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+.links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    margin-right: 10%;
+}
+.link{
+    color: white;
+    text-decoration: none;
+    margin-left: 8rem;
+    font-size: 1.3rem;
+}
+
+
+#about {
+    background-image: url(https://images.unsplash.com/photo-1447078806655-40579c2520d6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 4rem;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    justify-content: flex-start;
+   
+}
+.about-container{
+    background-color: black;
+    color: white;
+    padding: 2rem;
+    max-width: 300px;
+}
+.about-container h1{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.about-container p{
+    margin-bottom: 2rem;
+    line-height: 1.5;
+}
+
+/* footer */
+footer{
+    background-color: black;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+}
+.foot{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    justify-items: center;
+    margin-bottom: 2rem;
+}
+.fa-brands{
+    margin-top: 1rem;
+    font-size: 1.5rem;
+    margin-left: .5rem;
+}
+#about1 {
+    background-image: url(https://plus.unsplash.com/premium_photo-1714245811558-4608b6ea365b?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    height: 59vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 4rem;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: start;
+    justify-content: flex-start;
+   
+}
+#about1 div{
+    background-color: black;
+    color: white;
+    margin-left: 30%;
+    padding: 2rem ;
+}
+#about1 div h1, .abt-text h1{
+    
+    color: white;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+#about1 div p, .abt-text p{
+    
+    text-align: justify;
+    font-size: 1rem;
+}
+
+#img1{
+    background-image: url(https://images.unsplash.com/photo-1745236549199-542fe7a368f4?q=80&w=465&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    height: 59vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 4rem;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    justify-content: flex-start;
+}
+#img2{
+    background-image: url(https://images.unsplash.com/photo-1663530761401-15eefb544889?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    height: 59vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 4rem;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    justify-content: flex-start;
+}
+
+.abt-text{
+    width: 100%;
+    background-color: black;
+    color: white;
+    margin-left: .01%;
+    padding: 3rem ;
+    position: sticky;
+}
+.abt-text p{
+    padding-left: 33%;
+
+}
+.img{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+/* menubar */
+#menu {
+    background-image: url(https://images.unsplash.com/photo-1695987196855-3770e1f1a100?q=80&w=385&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    min-height: 105vh;
+    padding-left: 4rem;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    justify-content: flex-start;
+    color: white;
+}
+#headi{
+    padding-top: 6%;
+    margin-bottom: 3%;
+    font-size: 4rem;
+    font-weight: 600;
+}
+.main{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    
+}
+.main div{
+    margin-bottom: 8%;
+}
+.span1{
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.main div table{
+    margin-top: 3%;
+    width: 80%;
+    margin: 1rem, 0;
+}
+.main div table th ,td{
+    padding: 6px;
+    font-size: 1.2rem;
+    background-color: black;
+}
+
+/* media quries */
+
+#check {
+    display: none;
+}
+
+.icons {
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: white;
+    position: absolute;
+    right: 5%;
+    display: none;
+}
+
+@media(max-width:1000px) {
+    .icons{
+        display: flex;
+    }
+    #cancel{
+        display: none;
+    }
+    #check:checked ~ .icons #menubar{
+        display: none;
+    }
+     #check:checked ~ .icons #cancel{
+        display: block;
+    }
+     #check:checked ~ .links{
+        display: block;
+    }
+
+    .links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: rgba(125, 121, 121, 0.55);
+        width: 100%;
+        display: none;
+    }
+
+    .links a {
+        display: block;
+        margin: 1rem 0px;
+        text-align: center;
+
+    }
+}
+
+@media screen and (max-width: 1000px){
+    #about1{
+        justify-content: center;
+        padding-left: 0;
+        text-align: center;
+    }
+     #about1 div{
+        margin-left: 0;
+        margin-top: 4rem;
+        padding: 1.5rem;
+        max-width: 80%;
+    }
+    .abt-text{
+        text-align: center;
+        padding: 2rem;
+       
+    }
+    .abt-text p{
+       padding-left: 1rem;
+    }
+
+    .main{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+
+}
+#menu{
+    height: 300vh;
+}
+#headi{
+    padding-top: 18%;
+
+}
+#f{
+    margin-top: 1rem;
+
+    
+}
+
+}
